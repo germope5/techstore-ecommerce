@@ -1,0 +1,40 @@
+{
+  "name": "shopping-cart",
+  "version": "1.0.0",
+  "description": "Shopping Cart Application with Layered Architecture",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/API/index.js",
+    "dev": "npm run dev --prefix PRESENTATION/web",
+    "dev:server": "ts-node API/index.ts",
+    "build": "tsc",
+    "build:web": "npm run build --prefix PRESENTATION/web",
+    "test": "jest",
+    "lint": "eslint API/**/*.ts"
+  },
+  "keywords": [
+    "shopping-cart",
+    "ecommerce",
+    "typescript",
+    "layered-architecture"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.0.0",
+    "concurrently": "^9.2.1",
+    "prisma": "^7.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.4.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "resend": "^6.9.2",
+    "stripe": "^20.4.0",
+    "zod": "^4.3.6"
+  }
+}

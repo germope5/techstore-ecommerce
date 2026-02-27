@@ -1,0 +1,32 @@
+node_modules/
+dist/
+
+# Configuraciones Sensibles
+config/
+.env
+.env.*
+!.env.example
+
+# Archivos de SO
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Prisma generated client
+/generated/prisma
+
+# Next.js build output
+PRESENTATION/web/.next/
+PRESENTATION/web/out/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Turbopack
+.turbo/
